@@ -1,0 +1,11 @@
+apiVersion: 1
+
+datasources:
+  - name: EU Affordability
+    type: frser-sqlite-datasource
+    uid: eu_affordability
+    access: proxy
+    isDefault: true
+    editable: true
+    jsonData:
+      path: /var/lib/grafana/data-files/eu_affordability.db
